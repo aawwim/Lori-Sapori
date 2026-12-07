@@ -1,3 +1,7 @@
+/* 
+   MOBILE
+ */
+
 .menu-section {
   display: flex;
   flex-direction: column;
@@ -17,12 +21,20 @@
   flex-direction: column;
 }
 
-h1 {
+/* MENU TITLE */
+
+.menu-info h1 {
   color: #301c1d;
   font-family: "Newsreader", serif;
   font-size: 6.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
   text-align: left;
+  margin: 0;
 }
+
+/* MENU CARDS */
 
 .menu-cards {
   display: flex;
@@ -34,19 +46,21 @@ h1 {
 }
 
 .info-label {
+  color: var(--text, #301c1d);
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%;
+}
+
+.info-label-banner {
   color: #000;
   font-family: "Roboto Mono", monospace;
-  font-size: 1rem;
-  font-weight: 400;
-  line-height: 120%;
-}
-info-label-banner {
-  color: #000;
-  font-family: "Roboto Mono";
   font-size: 1.25rem;
   font-style: normal;
   font-weight: 400;
-  line-height: 120%; /* 1.5rem */
+  line-height: 120%;
 }
 
 .card-info {
@@ -54,6 +68,13 @@ info-label-banner {
   flex-direction: column;
   align-items: flex-start;
   gap: 0.75rem;
+}
+
+.card-info img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
 }
 
 .menu-discription .btn-primary {
@@ -73,80 +94,9 @@ info-label-banner {
   text-decoration-thickness: 0.1rem;
 }
 
-@media screen and (min-width: 1024px) {
-  .menu-section {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 2.5rem;
-    padding: 0;
-    margin-top: 4rem;
-    margin-left: 2.5rem;
-    margin-right: 2.5rem;
-  }
-
-  /* MENU + DESCRIPTION */
-
-  .menu-info {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: flex-start;
-    width: 100%;
-  }
-
-  .menu-info h1 {
-    font-family: "Newsreader", serif;
-    font-size: 6.875rem;
-    font-weight: 300;
-    line-height: 1;
-    margin: 0;
-    color: #301c1d;
-  }
-
-  .menu-discription {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    width: 34%;
-    max-width: 27rem;
-    gap: 1rem;
-  }
-
-  .info-label-banner {
-    font-size: 0.875rem;
-    line-height: 120%;
-  }
-
-  .menu-discription .btn-primary {
-    align-self: flex-start;
-    margin: 0;
-  }
-
-  /* MENU CARDS */
-
-  .menu-cards {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    align-items: start;
-    gap: 0.75rem;
-    width: 100%;
-  }
-
-  .card-info {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    width: 100%;
-    gap: 0.5rem;
-  }
-
-  .card-info img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-  }
-}
+/* 
+   TABLET
+*/
 
 @media screen and (min-width: 768px) and (max-width: 1023px) {
   .menu-section {
@@ -156,8 +106,6 @@ info-label-banner {
     padding: 0 2rem;
     margin-top: 3rem;
   }
-
-  /* MENU + DESCRIPTION */
 
   .menu-info {
     display: flex;
@@ -169,11 +117,8 @@ info-label-banner {
   }
 
   .menu-info h1 {
-    font-family: "Newsreader", serif;
-    font-size: 5rem;
-    font-weight: 300;
-    line-height: 1;
-    margin: 0;
+    font-size: 7.2rem;
+    font-weight: 400;
   }
 
   .menu-discription {
@@ -185,7 +130,7 @@ info-label-banner {
   }
 
   .info-label-banner {
-    font-size: 0.8rem;
+    font-size: 1.25rem;
     line-height: 130%;
   }
 
@@ -193,8 +138,6 @@ info-label-banner {
     align-self: flex-start;
     margin: 0;
   }
-
-  /* MENU CARDS */
 
   .menu-cards {
     display: grid;
@@ -211,11 +154,68 @@ info-label-banner {
     width: 100%;
     gap: 0.5rem;
   }
+}
 
-  .card-info img {
-    display: block;
+/* 
+   DESKTOP
+ */
+
+@media screen and (min-width: 1024px) {
+  .menu-section {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2.5rem;
+    padding: 0;
+    margin-top: 4rem;
+    margin-left: 2.5rem;
+    margin-right: 2.5rem;
+  }
+
+  .menu-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
     width: 100%;
-    height: auto;
-    object-fit: cover;
+  }
+
+  .menu-info h1 {
+    font-size: 7.2rem;
+    font-weight: 400;
+  }
+
+  .menu-discription {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 34%;
+    max-width: 27rem;
+    gap: 1rem;
+  }
+
+  .info-label-banner {
+    font-size: 1.25rem;
+    line-height: 130%;
+  }
+
+  .menu-discription .btn-primary {
+    align-self: flex-start;
+    margin: 0;
+  }
+
+  .menu-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .card-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 0.5rem;
   }
 }
