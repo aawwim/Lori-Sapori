@@ -1,3 +1,7 @@
+/* =========================
+   MOBILE
+========================= */
+
 .menu-section {
   display: flex;
   flex-direction: column;
@@ -6,6 +10,8 @@
   gap: 4rem;
   padding: 0 1.25rem;
   margin-top: 2.5rem;
+  margin-left: 0;
+  margin-right: 0;
 }
 
 .menu-info {
@@ -17,11 +23,15 @@
   flex-direction: column;
 }
 
-h1 {
-  color: #301c1d;
+.menu-info h1 {
+  color: var(--text, #301c1d);
   font-family: "Newsreader", serif;
   font-size: 6.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
   text-align: left;
+  margin: 0;
 }
 
 .menu-cards {
@@ -34,11 +44,26 @@ h1 {
 }
 
 .info-label {
+  color: var(--text, #301c1d);
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%;
+}
+
+.info-label-banner {
   color: #000;
   font-family: "Roboto Mono", monospace;
-  font-size: 1rem;
+  font-size: 1.25rem;
+  font-style: normal;
   font-weight: 400;
   line-height: 120%;
+}
+
+.menu-discription .info-label-banner {
+  font-family: "Roboto Mono", monospace;
+  font-weight: 400;
 }
 
 .card-info {
@@ -65,18 +90,18 @@ h1 {
   text-decoration-thickness: 0.1rem;
 }
 
-@media screen and (min-width: 1024px) {
+/* =========================
+   TABLET
+========================= */
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
   .menu-section {
     flex-direction: column;
     align-items: stretch;
-    gap: 2.5rem;
-    padding: 0;
-    margin-top: 4rem;
-    margin-left: 2.5rem;
-    margin-right: 2.5rem;
+    gap: 3rem;
+    padding: 0 2rem;
+    margin-top: 3rem;
   }
-
-  /* MENU + DESCRIPTION */
 
   .menu-info {
     display: flex;
@@ -84,29 +109,26 @@ h1 {
     justify-content: space-between;
     align-items: flex-start;
     width: 100%;
+    gap: 2rem;
   }
 
   .menu-info h1 {
-    font-family: "Newsreader", serif;
-    font-size: 6.875rem;
-    font-weight: 300;
-    line-height: 1;
-    margin: 0;
-    color: #301c1d;
+    font-size: 5rem;
+    font-weight: 400;
+    line-height: normal;
   }
 
   .menu-discription {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    width: 34%;
-    max-width: 27rem;
+    width: 45%;
     gap: 1rem;
   }
 
-  .info-label-banner {
-    font-size: 0.875rem;
-    line-height: 120%;
+  .menu-discription .info-label-banner {
+    font-size: 0.8rem;
+    line-height: 130%;
   }
 
   .menu-discription .btn-primary {
@@ -114,14 +136,12 @@ h1 {
     margin: 0;
   }
 
-  /* MENU CARDS */
-
   .menu-cards {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    align-items: start;
-    gap: 0.75rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1rem;
     width: 100%;
+    align-items: start;
   }
 
   .card-info {
@@ -140,16 +160,20 @@ h1 {
   }
 }
 
-@media screen and (min-width: 768px) and (max-width: 1023px) {
+/* =========================
+   DESKTOP
+========================= */
+
+@media screen and (min-width: 1024px) {
   .menu-section {
     flex-direction: column;
     align-items: stretch;
-    gap: 3rem;
-    padding: 0 2rem;
-    margin-top: 3rem;
+    gap: 2.5rem;
+    padding: 0;
+    margin-top: 4rem;
+    margin-left: 2.5rem;
+    margin-right: 2.5rem;
   }
-
-  /* MENU + DESCRIPTION */
 
   .menu-info {
     display: flex;
@@ -157,28 +181,26 @@ h1 {
     justify-content: space-between;
     align-items: flex-start;
     width: 100%;
-    gap: 2rem;
   }
 
   .menu-info h1 {
-    font-family: "Newsreader", serif;
-    font-size: 5rem;
-    font-weight: 300;
-    line-height: 1;
-    margin: 0;
+    font-size: 7.2rem;
+    font-weight: 400;
+    line-height: normal;
   }
 
   .menu-discription {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    width: 45%;
+    width: 34%;
+    max-width: 27rem;
     gap: 1rem;
   }
 
-  .info-label-banner {
-    font-size: 0.8rem;
-    line-height: 130%;
+  .menu-discription .info-label-banner {
+    font-size: 0.875rem;
+    line-height: 120%;
   }
 
   .menu-discription .btn-primary {
@@ -186,14 +208,12 @@ h1 {
     margin: 0;
   }
 
-  /* MENU CARDS */
-
   .menu-cards {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2rem 1rem;
-    width: 100%;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     align-items: start;
+    gap: 0.75rem;
+    width: 100%;
   }
 
   .card-info {
