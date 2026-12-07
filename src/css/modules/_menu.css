@@ -64,3 +64,54 @@ h1 {
   text-underline-offset: 5px;
   text-decoration-thickness: 0.1rem;
 }
+@media screen and (min-width: 1024px) {
+  .menu-section {
+    flex-direction: column;
+    padding: 0;
+    gap: 2.5rem;
+    margin-top: 4rem;
+  }
+
+  .menu-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .menu-info h1 {
+    font-size: 6.875rem;
+    margin: 0;
+  }
+
+  .menu-discription {
+    width: 35%;
+    max-width: 27rem;
+    gap: 1rem;
+  }
+
+  .menu-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+    width: 100%;
+    align-items: start;
+  }
+
+  .card-info {
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .card-info img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+
+  .menu-discription .btn-primary {
+    align-self: flex-end;
+  }
+}
