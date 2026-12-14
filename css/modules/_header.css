@@ -9,7 +9,7 @@ header {
   padding: 1rem 1.25rem 3rem;
   flex-direction: column;
   align-items: center;
-  gap: 2rem;
+  gap: 5rem;
   align-self: stretch;
   color: #ffffff;
 }
@@ -78,11 +78,11 @@ header {
   margin-top: 1.5rem;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 500px) {
   header {
     min-height: 53.5625rem;
     padding: 1.5rem 4rem;
-    gap: 5rem;
+    gap: 9rem;
   }
 
   .header-nav-bar {
