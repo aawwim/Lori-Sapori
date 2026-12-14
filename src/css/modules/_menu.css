@@ -23,17 +23,6 @@
 
 /* MENU TITLE */
 
-.menu-info h1 {
-  color: #301c1d;
-  font-family: "Newsreader", serif;
-  font-size: 6.875rem;
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
-  text-align: left;
-  margin: 0;
-}
-
 /* MENU CARDS */
 
 .menu-cards {
@@ -57,7 +46,7 @@
 .info-label-banner {
   color: #000;
   font-family: "Roboto Mono", monospace;
-  font-size: 1.25rem;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 400;
   line-height: 120%;

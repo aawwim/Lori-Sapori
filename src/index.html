@@ -61,27 +61,27 @@
       <div class="menu-cards">
         <div class="card-info">
           <img
-            src="../card-info.png"
+            src="images/card-info.png"
             alt="Préparation d'une pizza napolitaine"
           />
           <p class="info-label-banner">La Pizza Napolitaine</p>
         </div>
         <div class="card-info">
-          <img src="../image 8.png" alt="Pâtes Penne all’arrabbiata" />
+          <img src="images/image 8.png" alt="Pâtes Penne all’arrabbiata" />
           <p class="info-label-banner">Penne all’arrabbiata</p>
         </div>
         <div class="card-info">
-          <img src="../image 8-1.png" alt="Lasagnes épinards-ricotta" />
+          <img src="images/image 8-1.png" alt="Lasagnes épinards-ricotta" />
           <p class="info-label-banner">Lasagnes épinards-ricotta</p>
         </div>
         <div class="card-info">
-          <img src="../image 8-2.png" alt="Panzanella italienne" />
+          <img src="images/salad2.png" alt="Salade de tomates à l’italienne" />
           <p class="info-label-banner">Panzanella</p>
         </div>
       </div>
     </div>
     <footer class="footer">
-      <img class="footer-logo" src="../images/logo-header.svg" alt="logo" />
+      <img class="footer-logo" src="images/logo-header.svg" alt="logo" />
       <div class="footer-info">
         <div class="block">
           <p class="footer-title">Adresse</p>
@@ -101,7 +101,7 @@
         </div>
       </div>
     </footer>
-    <div class="reservation-section">
+    <section class="reservation-section">
       <div class="title-titre">
         <h1>Réserver une table</h1>
         <p class="info-label">
@@ -111,58 +111,74 @@
           du jour et on reste pour le dessert. le dessert.
         </p>
       </div>
-     
-     
+
       <div class="form">
-      </div class=fields>
-        <form class="reservation-form">
+        <div class="fields">
+          <form class="reservation-form">
+            <div class="fields">
+              <label for="name">Nom</label>
+              <div class="input-wrapper">
+                <i class="icon-user"></i>
+                <input type="text" id="name" placeholder="Camille Martin" />
+              </div>
 
-  
-  <div class="fields">
-    <label for="name">Nom</label>
-    <div class="input-wrapper">
-      <i class="icon-user"></i>
-      <input type="text" id="name" placeholder="Camille Martin">
-    </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date">Date</label>
+                  <div class="input-wrapper">
+                    <i class="icon-calendar"></i>
+                    <input type="date" id="date" />
+                  </div>
+                </div>
 
-  <div class="form-row">
-    <div class="form-group">
-      <label for="date">Date</label>
-      <div class="input-wrapper">
-        <i class="icon-calendar"></i>
-        <input type="date" id="date">
-      </div>
-    </div>
-
-    <div class="form-group">
-      <label for="time">Heure</label>
-      <div class="input-wrapper">
-        <i class="icon-clock"></i>
-        <input type="time" id="time">
-      </div>
-    </div>
-  </div>
-</div> 
-  <div class="button" Réserver>
-    <button type="submit" class="btn btn-primary">Réserver</button>
-  </div>
-</form>
-      
-      <div class="about-section">
-        <div class="about-content">
-          <h1>À <br> propos</h1>
-          <p class="info-label">Chez Loro Sapori, nous croyons que la cuisine est avant tout une histoire de passion et de partage.
-
-Inspirés par les traditions italiennes, nous mettons à l’honneur des recettes authentiques, des produits de qualité et le plaisir de bien manger. Notre souhait est de vous offrir bien plus qu’un repas : un moment chaleureux, comme en Italie.
-
-La passion de l’Italie, dans chaque assiette.</p>
-        </div>
-        <div class="about-image">
-          <img src="../images/man1.jpg" alt="Image de la cuisine italienne" />
-          <img src="../images/2mans.jpg" alt="Image de la cuisine italienne" />
-          
+                <div class="form-group">
+                  <label for="time">Heure</label>
+                  <div class="input-wrapper">
+                    <i class="icon-clock"></i>
+                    <input type="time" id="time" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="button">
+              <button type="submit" class="btn btn-primary">Réserver</button>
+            </div>
+          </form>
         </div>
       </div>
-    </div>
+    </section>
+
+    <section class="about-section">
+      <div class="about-content">
+        <h1>
+          À <br />
+          propos
+        </h1>
+        <p class="info-label">
+          Chez Loro Sapori, nous croyons que la cuisine est avant tout une
+          histoire de passion et de partage. <br /><br />
+
+          Inspirés par les traditions italiennes, nous mettons à l’honneur des
+          recettes authentiques, des produits de qualité et le plaisir de bien
+          manger. Notre souhait est de vous offrir bien plus qu’un repas : un
+          moment chaleureux, comme en Italie. <br /><br />
+
+          La passion de l’Italie, dans chaque assiette.
+        </p>
+      </div>
+      <div class="about-image">
+        <img
+          class="about-photo-main"
+          src="images/man1.jpg"
+          alt="Barman préparant un cocktail dans le restaurant"
+        />
+
+        <img
+          class="about-photo-secondary"
+          src="images/2mans.jpg"
+          alt="Ambiance et cuisine italienne de Loro Sapori"
+        />
+      </div>
+    </section>
   </body>
 </html>
