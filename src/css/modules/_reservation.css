@@ -1,0 +1,16 @@
+.reservation-section {
+  display: flex;
+  padding: 2.75rem 5.0625rem;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4.4375rem;
+  align-self: stretch;
+  color: #6e0010;
+}
+.reservation-titre {
+  font-family: Arapey;
+  font-size: 3rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 110%; /* 3.3rem */
+}
